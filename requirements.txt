@@ -1,0 +1,15 @@
+ultralytics
+torch
+torchvision
+scikit-learn
+scikit-image
+opencv-python-headless
+matplotlib
+seaborn
+pillow
+tqdm
+joblib
+kagglehub
+pywavelets
+pandas
+numpy
